@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-15T09:29:29.983Z",
+  "generatedAt": "2026-12-20T18:54:39.339Z",
   "entries": [
+    {
+      "entryType": "post",
+      "path": "/ru/blog/chto-podarit-gitaristu-na-novyj-god/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/chto-podarit-gitaristu-na-novyj-god/",
+        "en": "/en/blog/christmas-gifts-for-guitarists/"
+      },
+      "xDefaultPath": "/ru/blog/chto-podarit-gitaristu-na-novyj-god/",
+      "changefreq": "weekly",
+      "priority": "0.75",
+      "lastmod": "2026-12-20",
+      "title": "Что подарить гитаристу: идеи подарков на Новый год",
+      "description": "Что подарить гитаристу на Новый год? Кабели, ремни, стреплоки, тюнеры, наушники, усилители и другие идеи. А также подарки, с которыми легко ошибиться.",
+      "date": "2026-12-20",
+      "intro": "Что подарить гитаристу? От полезных аксессуаров до интересных музыкальных устройств — собрал идеи подарков, которые действительно могут пригодиться. А заодно расскажу, что лучше не покупать, не зная предпочтений музыканта.",
+      "coverImageUrl": "/blog-assets/ru/chto-podarit-gitaristu-na-novyj-god/cover.png"
+    },
+    {
+      "entryType": "post",
+      "path": "/en/blog/christmas-gifts-for-guitarists/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/chto-podarit-gitaristu-na-novyj-god/",
+        "en": "/en/blog/christmas-gifts-for-guitarists/"
+      },
+      "xDefaultPath": "/ru/blog/chto-podarit-gitaristu-na-novyj-god/",
+      "changefreq": "weekly",
+      "priority": "0.75",
+      "lastmod": "2026-12-20",
+      "title": "What to Get a Guitarist for Christmas: Gift Ideas and What to Avoid",
+      "description": "Looking for a Christmas gift for a guitarist? Cables, straps, strap locks, tuners, headphones, amps, and more — plus gifts that are surprisingly easy to get wrong.",
+      "date": "2026-12-20",
+      "intro": "What should you get a guitarist for Christmas? From useful accessories to interesting music gear, I put together a list of things that can genuinely be useful — and a few gifts I would avoid unless you know exactly what the guitarist wants.",
+      "coverImageUrl": "/blog-assets/en/christmas-gifts-for-guitarists/cover.png"
+    },
     {
       "entryType": "post",
       "path": "/ru/blog/sluchaynoe-slovo-i-fraza-dlya-songraytinga/",
@@ -651,6 +687,19 @@
     },
     {
       "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
+        "en": "/en/blog/tag/guitar/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/ru/blog/tag/%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0/",
       "language": "ru",
       "alternates": {
@@ -661,19 +710,6 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-08-01"
-    },
-    {
-      "entryType": "tag",
-      "path": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
-      "language": "ru",
-      "alternates": {
-        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
-        "en": "/en/blog/tag/guitar/"
-      },
-      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
-      "changefreq": "weekly",
-      "priority": "0.6",
-      "lastmod": "2026-05-29"
     },
     {
       "entryType": "tag",
@@ -1015,6 +1051,32 @@
     },
     {
       "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
+        "en": "/en/blog/tag/guitar-gear/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B/",
+        "en": "/en/blog/tag/guitar-accessories/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/ru/blog/tag/%D0%B3%D1%80%D1%83%D0%B2/",
       "language": "ru",
       "alternates": {
@@ -1051,6 +1113,19 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-05-29"
+    },
+    {
+      "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%B8%D0%B4%D0%B5%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B8%D0%B4%D0%B5%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2/",
+        "en": "/en/blog/tag/gift-ideas/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B8%D0%B4%D0%B5%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
     },
     {
       "entryType": "tag",
@@ -1158,6 +1233,19 @@
     },
     {
       "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/",
+        "en": "/en/blog/tag/music/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC/",
       "language": "ru",
       "alternates": {
@@ -1168,6 +1256,19 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-04-13"
+    },
+    {
+      "entryType": "tag",
+      "path": "/ru/blog/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/",
+      "language": "ru",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/",
+        "en": "/en/blog/tag/christmas-gifts/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
     },
     {
       "entryType": "tag",
@@ -1444,6 +1545,19 @@
     },
     {
       "entryType": "tag",
+      "path": "/en/blog/tag/guitar/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
+        "en": "/en/blog/tag/guitar/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/en/blog/tag/practice/",
       "language": "en",
       "alternates": {
@@ -1454,19 +1568,6 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-08-01"
-    },
-    {
-      "entryType": "tag",
-      "path": "/en/blog/tag/guitar/",
-      "language": "en",
-      "alternates": {
-        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
-        "en": "/en/blog/tag/guitar/"
-      },
-      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0/",
-      "changefreq": "weekly",
-      "priority": "0.6",
-      "lastmod": "2026-05-29"
     },
     {
       "entryType": "tag",
@@ -1756,6 +1857,19 @@
     },
     {
       "entryType": "tag",
+      "path": "/en/blog/tag/christmas-gifts/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/",
+        "en": "/en/blog/tag/christmas-gifts/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/en/blog/tag/circle-of-fifths/",
       "language": "en",
       "alternates": {
@@ -1847,6 +1961,19 @@
     },
     {
       "entryType": "tag",
+      "path": "/en/blog/tag/gift-ideas/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B8%D0%B4%D0%B5%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2/",
+        "en": "/en/blog/tag/gift-ideas/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B8%D0%B4%D0%B5%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
       "path": "/en/blog/tag/groove/",
       "language": "en",
       "alternates": {
@@ -1857,6 +1984,32 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-05-19"
+    },
+    {
+      "entryType": "tag",
+      "path": "/en/blog/tag/guitar-accessories/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B/",
+        "en": "/en/blog/tag/guitar-accessories/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D0%B0%D0%BA%D1%81%D0%B5%D1%81%D1%81%D1%83%D0%B0%D1%80%D1%8B/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
+    },
+    {
+      "entryType": "tag",
+      "path": "/en/blog/tag/guitar-gear/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
+        "en": "/en/blog/tag/guitar-gear/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
     },
     {
       "entryType": "tag",
@@ -2000,6 +2153,19 @@
       "changefreq": "weekly",
       "priority": "0.6",
       "lastmod": "2026-04-09"
+    },
+    {
+      "entryType": "tag",
+      "path": "/en/blog/tag/music/",
+      "language": "en",
+      "alternates": {
+        "ru": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/",
+        "en": "/en/blog/tag/music/"
+      },
+      "xDefaultPath": "/ru/blog/tag/%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0/",
+      "changefreq": "weekly",
+      "priority": "0.6",
+      "lastmod": "2026-12-20"
     },
     {
       "entryType": "tag",
